@@ -9,7 +9,7 @@
 </head>
 
 <body>
-<img src="images/site web E-commerce.png" width="300">
+
     <header>
         <nav class="navbar">
             <h2>⨳Soli⨳<span>Ways</span></h2>
